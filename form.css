@@ -1,0 +1,25 @@
+:root {
+
+--Dudu1: #e121be;
+--Dudu2:#bc1212;
+
+
+
+}
+    body
+    {
+       font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+       margin: 50px;
+       background-color: aquamarine;
+       color: blue;
+       
+    }
+h1 
+{
+text-align: center;
+color: #891473;
+}
+
+h2{
+    text-align: center;
+}
